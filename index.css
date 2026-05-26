@@ -1,0 +1,109 @@
+:root {
+    --color-primary: #2d5a3d;
+    --color-background: #fafaf7;
+    --color-accent: #e8c547;
+    --color-text: #1a1a1a;
+}
+
+
+h1, h2, h3 {
+    font-family: "Fraunces", serif;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background-color: var(--color-background);
+    color: var(--color-text);
+}
+
+.navbar {
+    background-color: var(--color-background) !important;
+}
+
+.nav-link {
+    color: var(--color-text) !important;
+}
+
+.nav-link.btn {
+    background-color: var(--color-primary);
+    color: white !important;
+    padding: 6px 16px;
+    border-radius: 4px;
+}
+
+.nav-link.active {
+    color: var(--color-primary) !important;
+    font-weight: 600;
+}
+
+#landing {
+    background: linear-gradient(to right, rgba(0,0,0,0.7) 30%, transparent 60%),
+    url("./images/banner.jpeg") no-repeat 70% / cover;
+    image-rendering: auto;
+}
+
+#landing-button {
+    background-color: var(--color-primary);
+    color: white;
+    padding: 12px 28px;
+    border-radius: 4px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+
+#landing-button:hover {
+    background-color: var(--color-accent);
+}
+
+
+.card {
+    border: 1px solid #e8e4de;
+    border-radius: 8px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    background-color: var(--color-background);
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px 8px 0 0;
+}
+
+.card .badge {
+    background-color: var(--color-accent);
+    color: var(--color-text);
+    width: fit-content;
+    font-weight: 500;
+}
+
+.card .btn {
+    background-color: var(--color-primary);
+    color: white;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+.card .btn:hover {
+    background-color: #1e3d2a;
+}
+
+.nav-tabs .nav-link {
+    color: var(--color-text);
+}
+
+.nav-tabs .nav-link.active {
+    color: var(--color-primary);
+    font-weight: 600;
+    border-bottom: 2px solid var(--color-primary);
+}
+
+#footer {
+    border-top: 2px solid #e8e4de;
+}
